@@ -1,4 +1,4 @@
-import {Link} from "react-router-dom";
+import {Link} from "react-router";
 
 
 export default function ErrorPage() {
@@ -6,7 +6,7 @@ export default function ErrorPage() {
         <section className="section error-page">
             <div className="error-container">
                 <h1>
-                    Oops! It`s dead end
+                    Oops! It's a dead end
                 </h1>
                 <Link className="btn-primary" to="/">
                     Back home
